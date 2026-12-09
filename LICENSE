@@ -1,0 +1,38 @@
+This repository uses two licenses:
+
+  * Code (.py files, and the code cells of .ipynb notebooks): MIT License (below).
+  * Everything else (text, Markdown files including the AI instruction files, images,
+    diagrams, and the text cells of notebooks): Creative Commons Attribution 4.0
+    International (CC BY 4.0). Full text: LICENSE-CC-BY-4.0.txt, or
+    https://creativecommons.org/licenses/by/4.0/
+
+See "How to credit this work" in README.md for a suggested attribution.
+
+Neither license covers the "legoeducation" Python package, which is published by the
+LEGO Group under its own license (Business Source License 1.1; see
+https://pypi.org/project/legoeducation/). LEGO® and related marks are trademarks of the
+LEGO Group (see README.md).
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Ethan Danahy and the Tufts Center for Engineering Education and Outreach (CEEO)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

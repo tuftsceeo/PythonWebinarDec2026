@@ -1,0 +1,5 @@
+# Packages for the webinar project. Install (or update) them all with:
+#     pip install -r requirements.txt --upgrade
+legoeducation     # LEGO Education hardware (brings bleak, its Bluetooth library, with it)
+numpy             # fast number arrays and statistics
+matplotlib        # plots and graphs

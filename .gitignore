@@ -1,0 +1,28 @@
+# Virtual environments (each person creates their own)
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Files the example programs create when you run them
+colorsensor_*.csv
+reflection_plot.png
+spin_scan.png
+apple_sorter_log.csv
+apple_sorter_charts.png
+downloads/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit these)
+.env

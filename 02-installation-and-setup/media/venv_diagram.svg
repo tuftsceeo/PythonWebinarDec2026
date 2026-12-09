@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Diagram: each project folder has its own virtual environment with its own packages; Python itself is installed once and shared.">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fb0"/></marker></defs>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="480.0" y="40" font-size="26" font-weight="bold" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">What is a virtual environment?</text>
+<rect x="20" y="60" width="920" height="470" rx="16" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+<text x="40" y="88" font-size="14" font-weight="bold" text-anchor="start" fill="#5a6675" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">YOUR COMPUTER</text>
+<rect x="300" y="100" width="360" height="62" rx="10" fill="#e3effa" stroke="#2f6fb0" stroke-width="2"/>
+<text x="480" y="128" font-size="19" font-weight="bold" text-anchor="middle" fill="#1d4f85" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Python 3.14</text>
+<text x="480" y="150" font-size="13" font-weight="normal" text-anchor="middle" fill="#1d4f85" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">installed once (from python.org)</text>
+<rect x="45" y="200" width="420" height="310" rx="12" fill="#ffffff" stroke="#8a96a6" stroke-width="1.5"/>
+<text x="65" y="226" font-size="16" font-weight="bold" text-anchor="start" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">lego-webinar/</text>
+<rect x="65" y="240" width="380" height="190" rx="10" fill="#fff6cc" stroke="#d4a800" stroke-width="2"/>
+<text x="80" y="264" font-size="14" font-weight="bold" text-anchor="start" fill="#7a5c00" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">venv/  ·  the virtual environment</text>
+<rect x="80" y="278" width="350" height="30" rx="6" fill="#e3effa" stroke="#2f6fb0" stroke-width="1.5"/><text x="255.0" y="298" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">python  (a link to Python 3.14)</text>
+<rect x="80" y="316" width="170" height="30" rx="6" fill="#ffffff" stroke="#b08c00" stroke-width="1.5"/><text x="165.0" y="336" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">legoeducation 1.2.0</text>
+<rect x="260" y="316" width="170" height="30" rx="6" fill="#ffffff" stroke="#b08c00" stroke-width="1.5"/><text x="345.0" y="336" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">bleak 3.1.0</text>
+<rect x="80" y="354" width="170" height="30" rx="6" fill="#ffffff" stroke="#b08c00" stroke-width="1.5"/><text x="165.0" y="374" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">numpy 2.x</text>
+<rect x="260" y="354" width="170" height="30" rx="6" fill="#ffffff" stroke="#b08c00" stroke-width="1.5"/><text x="345.0" y="374" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">matplotlib 3.x</text>
+<text x="255" y="412" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#7a5c00" font-style="italic" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">packages you pip install land HERE</text>
+<rect x="65" y="445" width="180" height="34" rx="6" fill="#eef2f6" stroke="#a3aebb" stroke-width="1.5"/>
+<text x="155" y="467" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">singlemotor.py</text>
+<rect x="265" y="445" width="180" height="34" rx="6" fill="#eef2f6" stroke="#a3aebb" stroke-width="1.5"/>
+<text x="355" y="467" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">requirements.txt</text>
+<rect x="495" y="200" width="420" height="310" rx="12" fill="#ffffff" stroke="#8a96a6" stroke-width="1.5"/>
+<text x="515" y="226" font-size="16" font-weight="bold" text-anchor="start" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">another-project/</text>
+<rect x="515" y="240" width="380" height="190" rx="10" fill="#fff6cc" stroke="#d4a800" stroke-width="2"/>
+<text x="530" y="264" font-size="14" font-weight="bold" text-anchor="start" fill="#7a5c00" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">venv/  ·  its own separate toolbox</text>
+<rect x="530" y="278" width="350" height="30" rx="6" fill="#e3effa" stroke="#2f6fb0" stroke-width="1.5"/><text x="705.0" y="298" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">python  (a link to Python 3.14)</text>
+<rect x="530" y="316" width="170" height="30" rx="6" fill="#ffffff" stroke="#b08c00" stroke-width="1.5"/><text x="615.0" y="336" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">numpy 1.26 (older!)</text>
+<rect x="710" y="316" width="170" height="30" rx="6" fill="#ffffff" stroke="#b08c00" stroke-width="1.5"/><text x="795.0" y="336" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">flask 3.x</text>
+<text x="705" y="412" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#7a5c00" font-style="italic" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">different versions? no problem</text>
+<rect x="515" y="445" width="180" height="34" rx="6" fill="#eef2f6" stroke="#a3aebb" stroke-width="1.5"/>
+<text x="605" y="467" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">app.py</text>
+<rect x="715" y="445" width="180" height="34" rx="6" fill="#eef2f6" stroke="#a3aebb" stroke-width="1.5"/>
+<text x="805" y="467" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">requirements.txt</text>
+<path d="M420,278 L450,166" stroke="#2f6fb0" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M860,278 L630,166" stroke="#2f6fb0" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="452" y="196" font-size="12" font-weight="bold" text-anchor="start" fill="#2f6fb0" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">uses</text>
+<text x="742" y="214" font-size="12" font-weight="bold" text-anchor="start" fill="#2f6fb0" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">uses</text>
+<text x="480.0" y="558" font-size="15" font-weight="bold" text-anchor="middle" fill="#1f2937" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Each project folder gets its own venv with its own packages. Python itself is shared.</text>
+<text x="480.0" y="584" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#374151" font-style="normal" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">Active venv = "(venv)" at the start of your terminal prompt.   Broken? Delete venv/ and rebuild it from requirements.txt.</text>
+</svg>
