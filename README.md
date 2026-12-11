@@ -7,11 +7,10 @@ A walkthrough of the new LEGO Education Python package: installing it on your co
 the **Single Motor, Double Motor, Color Sensor and Controller** from the LEGO® Education Computer Science & AI kits with the official
 [`legoeducation`](https://pypi.org/project/legoeducation/) package. The same devices from the **LEGO® Education Science** kits work too.
 
-<!-- After the recording is published, replace VIDEO_ID below and remove these comment markers:
-[![Watch the webinar](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
--->
+[![Watch the webinar on YouTube](https://img.youtube.com/vi/JUxPCn7DPGs/maxresdefault.jpg)](https://youtu.be/JUxPCn7DPGs)
 
-> 📺 **Recording:** coming soon on YouTube, with chapters for every section.
+> 📺 **[Watch the recording on YouTube](https://youtu.be/JUxPCn7DPGs)** (34 minutes, with chapters). The times in the table below
+> jump straight to each section.
 >
 > **Watch now, try later.** The video moves quickly on purpose. Everything it shows (every command, file and explanation) is in
 > this repository, section by section, so you can work through it at your own pace.
@@ -56,15 +55,15 @@ Each folder matches a section of the webinar.
 
 | Folder | What's inside | Video |
 |---|---|---|
-| [`01-introduction`](01-introduction) | What this is (and isn't), and is it for you? | 0:00 |
-| [`02-installation-and-setup`](02-installation-and-setup) | VS Code, Python, virtual environments, installing `legoeducation` safely, troubleshooting | 2:40 |
-| [`03-checking-installation`](03-checking-installation) | A "coming back to my project" checklist, `check_setup.py`, your first connection | 7:23 |
-| [`04-writing-and-running-code`](04-writing-and-running-code) | Your first programs, Connection Cards, `search()`, **starter files for all four devices** | 11:41 |
-| [`05-combining-hardware`](05-combining-hardware) | Several devices in one program: sensors controlling motors | 15:29 |
-| [`06-data-part-1`](06-data-part-1) | Collect, analyze and visualize data: statistics, graphs and live graphs with numpy and matplotlib | 19:15 |
-| [`07-data-part-2-callbacks`](07-data-part-2-callbacks) | Callbacks: never miss an event; a state machine | 21:51 |
-| [`08-coding-with-genai`](08-coding-with-genai) | **The LEGO guide for AI assistants**, prompts, a sorting-machine example, teaching with AI | 26:43 |
-| [`09-going-further`](09-going-further) | Web control, a Jupyter lesson, more ideas, and what should come next | 32:13 |
+| [`01-introduction`](01-introduction) | What this is (and isn't), and is it for you? | [0:00](https://youtu.be/JUxPCn7DPGs?t=0) |
+| [`02-installation-and-setup`](02-installation-and-setup) | VS Code, Python, virtual environments, installing `legoeducation` safely, troubleshooting | [2:40](https://youtu.be/JUxPCn7DPGs?t=160) |
+| [`03-checking-installation`](03-checking-installation) | A "coming back to my project" checklist, `check_setup.py`, your first connection | [7:23](https://youtu.be/JUxPCn7DPGs?t=443) |
+| [`04-writing-and-running-code`](04-writing-and-running-code) | Your first programs, Connection Cards, `search()`, **starter files for all four devices** | [11:41](https://youtu.be/JUxPCn7DPGs?t=701) |
+| [`05-combining-hardware`](05-combining-hardware) | Several devices in one program: sensors controlling motors | [15:29](https://youtu.be/JUxPCn7DPGs?t=929) |
+| [`06-data-part-1`](06-data-part-1) | Collect, analyze and visualize data: statistics, graphs and live graphs with numpy and matplotlib | [19:15](https://youtu.be/JUxPCn7DPGs?t=1155) |
+| [`07-data-part-2-callbacks`](07-data-part-2-callbacks) | Callbacks: never miss an event; a state machine | [21:51](https://youtu.be/JUxPCn7DPGs?t=1311) |
+| [`08-coding-with-genai`](08-coding-with-genai) | **The LEGO guide for AI assistants**, prompts, a sorting-machine example, teaching with AI | [26:43](https://youtu.be/JUxPCn7DPGs?t=1603) |
+| [`09-going-further`](09-going-further) | Web control, a Jupyter lesson, more ideas, and what should come next | [32:13](https://youtu.be/JUxPCn7DPGs?t=1933) |
 
 
 ## Using an AI coding assistant?
